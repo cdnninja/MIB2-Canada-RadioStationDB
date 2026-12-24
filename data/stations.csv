@@ -12,7 +12,7 @@ id,include,region,market,frequency_mhz,callsign,name,pi,pi_status,logo,language,
 11,1,CA,Calgary,95.9,CHFM-FM,Star 95.9,C456,verified,CHFM_FM.png,en,car tuner list; WTFDA,
 12,1,CA,Calgary,96.9,CJAQ-FM,Jack 96.9,C954,verified,CJAQ_FM.png,en,car tuner list; WTFDA,
 13,1,CA,Calgary,97.7,CHUP-FM,C97.7,C5EF,verified,CHUP_FM.png,en,car tuner list; WTFDA,
-14,1,CA,Calgary,98.5,CIBK-FM,Virgin Radio 98.5,C6A8,verified,CIBK_FM.png,en,car tuner list; WTFDA,
+14,1,CA,Calgary,98.5,CIBK-FM,Virgin 98.5,C6A8,verified,CIBK_FM.png,en,car tuner list; WTFDA,
 15,1,CA,Calgary,99.1,CBR-1-FM,CBC Radio One,B202,verified,CBC_Radio_One.png,en,car tuner list; WTFDA,CBC network code
 16,1,CA,Calgary,99.7,CFXO-FM,Sun Country 99.7,C37F,verified,CFXO_FM.png,en,car tuner list; WTFDA,Licensed to Okotoks
 17,0,CA,Calgary,100.3,VF5001,,,,,en,WTFDA,Reported silent Apr 2026
